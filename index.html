@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>國立臺灣師範大學「健康雙軌·體態升級」體態健康促進活動</title>
+    <style>
+        :root {
+            --primary-navy: #0A2540;
+            --accent-green: #20B2AA;
+            --light-green: #E6F8F6;
+            --bg-light: #F8FAFC;
+            --text-dark: #2D3748;
+            --text-gray: #4A5568;
+            --border-color: #E2E8F0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'PingFang TC', 'Microsoft JhengHei', 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1A365D 100%);
+            color: #FFFFFF;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .header-tag {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #FFFFFF;
+            font-size: 0.9rem;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px 16px;
+        }
+
+        .card {
+            background: #FFFFFF;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        .section-title {
+            font-size: 1.25rem;
+            color: var(--primary-navy);
+            border-bottom: 2px solid var(--accent-green);
+            padding-bottom: 8px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .info-item {
+            background-color: #F1F5F9;
+            padding: 16px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-navy);
+        }
+
+        .info-item strong {
+            display: block;
+            color: var(--primary-navy);
+            margin-bottom: 4px;
+            font-size: 0.95rem;
+        }
+
+        .process-list {
+            list-style: none;
+        }
+
+        .process-step {
+            position: relative;
+            padding-left: 36px;
+            margin-bottom: 20px;
+        }
+
+        .process-step:last-child {
+            margin-bottom: 0;
+        }
+
+        .process-badge {
+            position: absolute;
+            left: 0;
+            top: 2px;
+            width: 26px;
+            height: 26px;
+            background-color: var(--accent-green);
+            color: #FFFFFF;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .reward-box {
+            background-color: var(--light-green);
+            border: 1px solid #B2EBF2;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 12px;
+        }
+
+        .reward-title {
+            color: #00796B;
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .cta-container {
+            text-align: center;
+            margin: 32px 0 16px 0;
+        }
+
+        .btn-submit {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #FFFFFF;
+            font-size: 1.1rem;
+            font-weight: bold;
+            padding: 14px 36px;
+            border-radius: 30px;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(32, 178, 170, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: #179893;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background-color: var(--primary-navy);
+            color: #A0AEC0;
+            text-align: center;
+            padding: 24px 16px;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin-bottom: 4px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.4rem;
+            }
+            .card {
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="header-tag">學生事務處健康中心 × 體育室 跨單位合作</span>
+        <h1>「健康雙軌·體態升級」體態健康促進活動</h1>
+        <p>結合動態鍛鍊與生理數據追蹤，引導建立規律運動習慣，攜手打造理想健康體態！</p>
+    </header>
+
+    <div class="container">
+
+        <!-- 活動基本資訊 -->
+        <div class="card">
+            <h2 class="section-title">📌 活動基本資訊</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>🎯 參與對象</strong>
+                    報名運動班且 <strong>BMI &gt; 27</strong> 之本校教職員工生
+                </div>
+                <div class="info-item">
+                    <strong>👥 限額名額</strong>
+                    限額 <strong>40 名</strong>（依報名順序審核，額滿為止）
+                </div>
+                <div class="info-item">
+                    <strong>📅 活動時程</strong>
+                    115 年 9 月至 12 月（配合教職員運動班開班期間）
+                </div>
+                <div class="info-item">
+                    <strong>🎁 完課獎勵</strong>
+                    最高可獲得 <strong>200 元全家商品禮券</strong>
+                </div>
+            </div>
+        </div>
+
+        <!-- 辦理方式與執行流程 -->
+        <div class="card">
+            <h2 class="section-title">🔄 辦理方式與執行流程</h2>
+            <ul class="process-list">
+                <li class="process-step">
+                    <span class="process-badge">1</span>
+                    <strong>第一階段：開班前測（開班前或第一週內）</strong>
+                    <p style="color: var(--text-gray); font-size: 0.95rem;">填寫健康促進前測問卷，至本校體適能中心進行第 1 次身體組成分析量測，並線上提交問卷與報告。</p>
+                </li>
+                <li class="process-step">
+                    <span class="process-badge">2</span>
+                    <strong>第二階段：規律運動與健康講座（開課期間 9-12 月）</strong>
+                    <p style="color: var(--text-gray); font-size: 0.95rem;">參與體育班課程（出席率需達 70% 以上，即 18 堂課及以上），並參加健康中心辦理之指定健康促進講座。</p>
+                </li>
+                <li class="process-step">
+                    <span class="process-badge">3</span>
+                    <strong>第三階段：結訓後測與獎勵核發（結訓後）</strong>
+                    <p style="color: var(--text-gray); font-size: 0.95rem;">填寫後測問卷，至體適能中心進行第 2 次身體組成分析量測並上傳報告。完成後依通知至健康中心辦理獎勵領取。</p>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 獎勵條件 -->
+        <div class="card">
+            <h2 class="section-title">🏆 階梯式行為改變獎勵機制</h2>
+            <p style="margin-bottom: 12px; font-size: 0.95rem; color: var(--text-gray);">完成指定健康促進條件者，即可獲得商品禮券獎勵（結訓後收到通知，請至樂活診所四樓健康中心辦理領取）：</p>
+            
+            <div class="reward-box" style="margin-bottom: 12px;">
+                <div class="reward-title">🥇 200 元商品禮券</div>
+                <p style="font-size: 0.95rem;"><strong>達成條件（三項皆完成）：</strong><br>
+                1. 運動班出席率達 70%（18 堂課及以上）<br>
+                2. 參與至少 1 堂健康中心辦理之指定健康促進講座<br>
+                3. 完成前後測（健康問卷與身體組成分析量測）</p>
+            </div>
+
+            <div class="reward-box" style="background-color: #F8FAFC; border-color: var(--border-color);">
+                <div class="reward-title" style="color: var(--primary-navy);">🥈 150 元商品禮券</div>
+                <p style="font-size: 0.95rem;"><strong>達成條件（兩項皆完成）：</strong><br>
+                1. 運動班出席率達 70%（18 堂課及以上）<br>
+                2. 完成前後測（健康問卷與身體組成分析量測）</p>
+            </div>
+        </div>
+
+        <!-- 線上報名按鈕 -->
+        <div class="cta-container">
+            <a href="https://forms.gle/XB1CL1ZBaC5C7XZP9" target="_blank" class="btn-submit">👉 點我線上報名（限額 40 名）</a>
+            <p style="font-size: 0.85rem; color: #718096; margin-top: 8px;">（報名後將與體育班報名名單核對，審核通過將另行發送通知）</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p><strong>國立臺灣師範大學學生事務處健康中心</strong></p>
+        <p>承辦人：陳護理師｜聯絡電話：02-7749-5754（校內分機 5754）</p>
+        <p>地點：樂活診所四樓健康中心辦公室</p>
+    </footer>
+
+</body>
+</html>
